@@ -1,4 +1,4 @@
-Este glossário reúne os principais conceitos do mercado financeiro, organizados por categorias para facilitar a compreensão de quem está iniciando.
+## Guia do Mercado Financeiro para Iniciante
 
 ### 1. Estrutura e Funcionamento do Mercado
 *   **Mercado Financeiro:** É o ambiente que viabiliza a negociação de produtos financeiros entre seus participantes.
